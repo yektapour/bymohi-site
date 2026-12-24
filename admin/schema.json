@@ -1,0 +1,95 @@
+{
+  "version": 2,
+  "site": {
+    "name": {"label": "Artist name", "help": "At the top of the site and in page titles", "type": "text", "max": 24, "required": true, "default": "Mohi"},
+    "title": {"label": "Site title on Google", "type": "text", "max": 70, "required": true, "default": "Mohi · Abstract digital works"},
+    "description": {"label": "Short site description", "help": "In Google results and link previews", "type": "area", "max": 200, "required": true, "default": "Mohi makes abstract digital works about stillness, decay and drift."},
+    "share": {"label": "Image for the site link preview", "help": "Shown when the site link is shared", "type": "work", "default": ""}
+  },
+  "intro": {
+    "lede": {"label": "Intro line", "type": "area", "max": 110, "required": true, "default": "Digital artist. Abstract works about stillness, decay and drift."},
+    "button": {"label": "Button text", "type": "text", "max": 28, "required": true, "default": "Explore the works →"}
+  },
+  "about": {
+    "paragraphs": {"label": "About text", "help": "Separate paragraphs with an empty line", "type": "paragraphs", "max": 2400, "required": true, "default": []},
+    "coda": {"label": "Closing line (larger)", "type": "text", "max": 90, "default": ""}
+  },
+  "contact": {
+    "email": {"label": "Contact email", "help": "At the bottom of the site and the end of About. Leave empty to remove it", "type": "email", "max": 80, "default": ""}
+  },
+  "notice": {
+    "on": {"label": "Show the notice", "type": "bool", "default": false},
+    "text": {"label": "Notice text", "help": "For example a drop or an exhibition. Shown at the top of every page", "type": "text", "max": 90, "default": ""},
+    "url": {"label": "Notice link (optional)", "type": "url", "max": 400, "default": ""}
+  },
+  "labels": {
+    "works": {"label": "Works menu", "type": "text", "max": 14, "required": true, "default": "Works"},
+    "about": {"label": "About menu", "type": "text", "max": 14, "required": true, "default": "About"},
+    "back": {"label": "Back", "type": "text", "max": 16, "required": true, "default": "← back"},
+    "contact": {"label": "Before the email in About", "type": "text", "max": 20, "default": "Contact"},
+    "threads": {"label": "Hint: open the threads", "type": "text", "max": 34, "required": true, "default": "open the threads"},
+    "circle": {"label": "Hint: the circle", "type": "text", "max": 34, "required": true, "default": "tap the circle"},
+    "sphere": {"label": "Hint: the spheres", "type": "text", "max": 34, "required": true, "default": "tap a sphere"},
+    "box": {"label": "Hint: back to the cube", "type": "text", "max": 34, "required": true, "default": "tap the circle to weave the box"},
+    "copyright": {"label": "Copyright line", "help": "{year} becomes the current year", "type": "text", "max": 40, "default": "© {year}"}
+  },
+  "theme": {
+    "ground": {"label": "Background", "type": "color", "default": "#2c2b28"},
+    "line": {"label": "Threads and lines", "type": "color", "default": "#c9b994"},
+    "text": {"label": "Main text", "type": "color", "default": "#ddcaa5"},
+    "dim": {"label": "Secondary text", "type": "color", "default": "#8f846b"},
+    "font": {"label": "Font", "type": "choice", "default": "classic", "options": {"classic": "Classic (current)", "editorial": "Editorial", "clean": "Clean and modern", "typewriter": "Typewriter"}}
+  },
+  "scene": {
+    "threads": {"label": "Number of threads", "help": "More threads fill the cube, but are heavier on phones", "type": "number", "min": 120, "max": 320, "step": 10, "default": 240},
+    "lines": {"label": "Thread strength", "type": "number", "min": 0.6, "max": 1.6, "step": 0.05, "default": 1},
+    "circle": {"label": "Size of the main circle", "type": "number", "min": 0.6, "max": 1.3, "step": 0.05, "default": 1},
+    "spheres": {"label": "Size of the small spheres", "type": "number", "min": 0.7, "max": 1.4, "step": 0.05, "default": 1},
+    "hole": {"label": "Size of the hole under the pointer", "type": "number", "min": 0.5, "max": 1.3, "step": 0.05, "default": 1},
+    "speed": {"label": "Animation speed", "type": "number", "min": 0.5, "max": 2, "step": 0.05, "default": 1},
+    "drift": {"label": "Speed of the slow drift", "help": "At zero the cube stays still", "type": "number", "min": 0, "max": 2.5, "step": 0.1, "default": 1},
+    "dust": {"label": "Dust specks in the background", "type": "bool", "default": true}
+  },
+  "gallery": {
+    "columns": {"label": "Columns on desktop", "type": "number", "min": 2, "max": 5, "step": 1, "default": 3},
+    "phoneColumns": {"label": "Columns on phone", "type": "number", "min": 1, "max": 3, "step": 1, "default": 2},
+    "links": {"label": "Market link under each work", "type": "bool", "default": true},
+    "collection": {"label": "Collection under each work", "type": "bool", "default": false},
+    "year": {"label": "Year under each work", "type": "bool", "default": false}
+  },
+  "lists": {
+    "links": {
+      "max": 8,
+      "item": {
+        "icon": {"label": "Icon", "type": "icon", "required": true, "default": "website"},
+        "url": {"label": "Address", "type": "url", "max": 400, "required": true, "default": ""}
+      }
+    },
+    "works": {
+      "max": 80,
+      "item": {
+        "slug": {"label": "Address on the site", "type": "slug", "max": 60, "required": true, "default": ""},
+        "title": {"label": "Title", "type": "text", "max": 60, "required": true, "default": ""},
+        "collection": {"label": "Collection", "type": "text", "max": 40, "default": ""},
+        "year": {"label": "Year", "type": "year", "default": ""},
+        "url": {"label": "Main link (market or work page)", "type": "url", "max": 400, "default": ""},
+        "medium": {"label": "Medium", "type": "text", "max": 60, "default": ""},
+        "size": {"label": "Size or edition", "type": "text", "max": 40, "default": ""},
+        "status": {"label": "Status", "type": "text", "max": 24, "default": ""},
+        "description": {"label": "Description", "help": "Shown only when the image is opened large", "type": "area", "max": 700, "default": ""},
+        "alt": {"label": "Image description", "help": "For blind visitors and Google: what the image shows", "type": "text", "max": 160, "default": ""},
+        "hidden": {"label": "Hidden from the site", "type": "bool", "default": false},
+        "more": {"label": "More links", "type": "links", "max": 3, "default": []}
+      }
+    }
+  },
+  "limits": {"visibleWorks": 60, "paragraphs": 8, "textContrast": 4.5, "lineContrast": 4.5, "dimContrast": 3, "moreLabel": 24},
+  "fonts": {
+    "classic": {"href": "https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Spectral:ital,wght@0,300;0,400;1,300&family=JetBrains+Mono:wght@400&display=swap", "display": "\"Tenor Sans\",\"Optima\",\"Candara\",sans-serif", "body": "\"Spectral\",Georgia,serif", "mono": "\"JetBrains Mono\",ui-monospace,Menlo,monospace"},
+    "editorial": {"href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=EB+Garamond:ital,wght@0,400;1,400&family=IBM+Plex+Mono:wght@400&display=swap", "display": "\"Cormorant Garamond\",Georgia,serif", "body": "\"EB Garamond\",Georgia,serif", "mono": "\"IBM Plex Mono\",ui-monospace,Menlo,monospace"},
+    "clean": {"href": "https://fonts.googleapis.com/css2?family=Jost:wght@400&family=Karla:ital,wght@0,300;0,400;1,300&family=DM+Mono:wght@400&display=swap", "display": "\"Jost\",\"Futura\",sans-serif", "body": "\"Karla\",Helvetica,Arial,sans-serif", "mono": "\"DM Mono\",ui-monospace,Menlo,monospace"},
+    "typewriter": {"href": "https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap", "display": "\"Courier Prime\",\"Courier New\",monospace", "body": "\"Courier Prime\",\"Courier New\",monospace", "mono": "\"Courier Prime\",\"Courier New\",monospace"}
+  },
+  "columns": {"2": ["2 320px", 560], "3": ["3 240px", 340], "4": ["4 200px", 270], "5": ["5 160px", 210]},
+  "phoneColumns": {"1": ["1 260px", 92], "2": ["2 150px", 46], "3": ["3 90px", 30]}
+}
